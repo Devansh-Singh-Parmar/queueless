@@ -2,9 +2,9 @@
 
 import { FormEvent, useCallback, useEffect, useState } from "react";
 import Link from "next/link";
-import { Wordmark } from "../../../../components/Wordmark.tsx";
+import { Wordmark } from "../../../../components/Wordmark";
 import { Qr } from "../../../../components/Qr";
-import type { AdminQueueState } from "../../../../lib/types.ts";
+import type { AdminQueueState } from "../../../../lib/types";
 import { formatWait, minutesAgo } from "../../../../lib/format.ts";
 
 const POLL_MS = 2500;
