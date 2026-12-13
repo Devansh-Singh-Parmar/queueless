@@ -5,7 +5,7 @@ import Link from "next/link";
 import { Wordmark } from "../../../../components/Wordmark";
 import { Qr } from "../../../../components/Qr";
 import type { AdminQueueState } from "../../../../lib/types";
-import { formatWait, minutesAgo } from "../../../../lib/format.ts";
+import { formatWait, minutesAgo } from "../../../../lib/format";
 
 const POLL_MS = 2500;
 
