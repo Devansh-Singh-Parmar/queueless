@@ -11,7 +11,9 @@ export async function POST(request: Request) {
   const parsed = bodySchema.safeParse(await request.json().catch(() => null));
   if (!parsed.success) {
     return NextResponse.json(
-      { error: "A queue name and an admin pass (4+ characters) are required." },
+      {
+        error: "A queue name and an admin pass (4+ char) are required.",
+      },
       { status: 400 },
     );
   }
