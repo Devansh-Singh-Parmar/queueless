@@ -1,9 +1,9 @@
 "use client";
 import { FormEvent, useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { Wordmark } from "./../../../../components/Wordmark";
-import type { PublicQueueState } from "../../../../lib/types";
-import { formatWait } from "../../../../lib/format";
+import { Wordmark } from "../../../components/Wordmark";
+import type { PublicQueueState } from "../../../lib/types";
+import { formatWait } from "../../../lib/format";
 
 type StoredEntry = { id: string; name: string };
 
